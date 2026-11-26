@@ -1,0 +1,15 @@
+# Notes / lessons / task descriptions stay local (only code goes to GitHub)
+*.md
+
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
